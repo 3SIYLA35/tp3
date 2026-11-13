@@ -1,0 +1,8 @@
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/filter/AuthFilter.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/listener/AppInitListener.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/model/Produit.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/model/ProduitDAO.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/web/DashboardServlet.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/web/LoginServlet.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/web/LogoutServlet.java
+/home/rachid-aarag/Documents/dev_2/solutions/jee/tp2/demo/src/main/java/ma/app/web/ProduitServlet.java

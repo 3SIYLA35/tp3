@@ -25,6 +25,22 @@
         <p>Aucun produit</p>
     </c:if>
 
+    <form action="produits" method="get">
+        <input type="hidden" name="action" value="rechercher">
+        
+        <label for="motCle">Recherche :</label>
+        <input type="text" id="motCle" name="motCle" value="${param.motCle}">
+        
+        <label for="tri">Trier par :</label>
+        <select id="tri" name="tri">
+            <option value="nom" ${param.tri == 'nom' ? 'selected' : ''}>Nom (A-Z)</option>
+            <option value="prix" ${param.tri == 'prix' ? 'selected' : ''}>Prix croissant</option>
+            <option value="prix_desc" ${param.tri == 'prix_desc' ? 'selected' : ''}>Prix décroissant</option>
+            <option value="stock" ${param.tri == 'stock' ? 'selected' : ''}>Stock</option>
+        </select>
+        
+        <button type="submit">Filtrer</button>
+    </form>
     <c:if test="${not empty produits}">
         <table border="1" cellpadding="8" cellspacing="0">
             <tr>

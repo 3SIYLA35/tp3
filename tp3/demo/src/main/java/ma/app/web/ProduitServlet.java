@@ -14,15 +14,15 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.servlet.http.HttpSession;
 import ma.app.model.Produit;
-import ma.app.model.ProduitDAO;
+import ma.app.model.ProduitDaoMemoire;
 
 @WebServlet("/produits")
 public class ProduitServlet extends HttpServlet {
-    private ProduitDAO dao;
+    private ProduitDaoMemoire dao;
 
     @Override
     public void init() throws ServletException {
-        dao = (ProduitDAO) getServletContext().getAttribute("produitDAO");
+        dao = (ProduitDaoMemoire) getServletContext().getAttribute("ProduitDaoMemoire");
     }
 
     @Override
@@ -48,7 +48,7 @@ public class ProduitServlet extends HttpServlet {
             String idStr = req.getParameter("id");
             try {
                 Long id = Long.parseLong(idStr);
-                Produit produit = dao.findById(id);
+                Produit produit = dao.trouverParId(id);
                 if (produit == null) {
                     resp.sendError(HttpServletResponse.SC_NOT_FOUND, "Produit introuvable");
                     return;
